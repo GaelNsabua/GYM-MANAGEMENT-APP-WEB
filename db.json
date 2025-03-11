@@ -1,0 +1,86 @@
+{
+  "members": [
+    {
+      "id": "1610",
+      "name": "Georges Washington",
+      "code": "DKX6IP",
+      "contact": "0853421234",
+      "subscriptionId": "0333",
+      "startDate": 1741680151571,
+      "endDate": 1752652951571,
+      "registrationDate": 1741680151571
+    },
+    {
+      "id": "2018",
+      "name": "Joan Marteau",
+      "code": "ULU2SR",
+      "contact": "0853345123",
+      "subscriptionId": "ea11",
+      "startDate": 1741681849584,
+      "endDate": 1744878649584,
+      "registrationDate": 1741681849584
+    },
+    {
+      "id": "d308",
+      "name": "GAEL MUKALA",
+      "code": "947MUB",
+      "contact": "0893456723",
+      "subscriptionId": "7c4f",
+      "startDate": 1741701725124,
+      "endDate": 1742306525124,
+      "registrationDate": 1741701725124
+    }
+  ],
+  "subscriptions": [
+    {
+      "id": "c4ae",
+      "type": "Bodybuilder plus",
+      "description": "Une formule pour les grands sportifs",
+      "price": 85
+    },
+    {
+      "id": "ea11",
+      "type": "Musculation",
+      "description": "Une formule pour un corps de rêve",
+      "price": 40
+    },
+    {
+      "id": "7c4f",
+      "type": "Bodybuilder plus plus",
+      "description": "Une formule pour les grands sportifs",
+      "price": 100
+    },
+    {
+      "id": "0333",
+      "type": "Halterophilie",
+      "description": "Une formule pour des biceps de rêves",
+      "price": 60
+    }
+  ],
+  "payments": [
+    {
+      "id": "46bf",
+      "memberId": "1610",
+      "amount": 85,
+      "date": 1741681693953
+    },
+    {
+      "id": "036d",
+      "memberId": "2018",
+      "amount": 40,
+      "date": 1741682867133
+    },
+    {
+      "id": "3805",
+      "memberId": "1610",
+      "amount": 85,
+      "date": 1741699144915
+    },
+    {
+      "id": "926d",
+      "memberId": "1610",
+      "amount": 40,
+      "date": 1741701971122
+    }
+  ]
+}
